@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ping Pong Rally</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Ping Pong Rally</h1>
+        <p class="tagline">W/S to move. First to 11 wins.</p>
+      </header>
+
+      <section class="scoreboard">
+        <div>
+          <span class="label">You</span>
+          <span id="player-score">0</span>
+        </div>
+        <div>
+          <span class="label">AI</span>
+          <span id="ai-score">0</span>
+        </div>
+      </section>
+
+      <canvas id="pong" width="900" height="520" aria-label="Ping Pong game board" role="img"></canvas>
+
+      <section class="controls">
+        <button id="toggle" type="button">Start</button>
+        <button id="reset" type="button">Reset</button>
+        <label class="checkbox">
+          <input type="checkbox" id="sound-toggle" checked />
+          <span>Sound on hit</span>
+        </label>
+      </section>
+
+      <footer>
+        <small>Built with vanilla JavaScript · Works great on desktop browsers</small>
+      </footer>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
